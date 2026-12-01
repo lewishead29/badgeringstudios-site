@@ -5,19 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Badgering Studios Ltd</title>
   <meta name="description" content="Badgering Studios Ltd is an independent studio building mobile apps.">
+  <meta name="theme-color" content="#0d0d0d">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <header class="bar">
+    <a class="brand" href="./" aria-label="Badgering Studios home">
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#badger"/></svg>
+      <span>Badgering Studios</span>
+    </a>
+    <span class="meta">Est. 2026 · England</span>
+  </header>
+
   <main>
-    <h1>Badgering Studios</h1>
-    <p class="lede">An independent studio building mobile apps.</p>
-    <p>Get in touch: <a href="mailto:hello@badgeringstudios.com">hello@badgeringstudios.com</a></p>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="status"><span class="dot" aria-hidden="true"></span> Heads down, building.</p>
+        <h1>
+          <span class="line">Badgering</span>
+          <span class="line outline">Studios</span>
+        </h1>
+        <p class="lede">An independent studio building mobile apps. Small team, stubborn about the details, and we keep at it until it feels right.</p>
+        <a class="cta" href="mailto:hello@badgeringstudios.com">
+          <span class="cta-label">Say hello</span>
+          <span class="cta-mail">hello@badgeringstudios.com</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <svg class="hero-mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#badger"/></svg>
+    </section>
   </main>
-  <footer>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Independent</span><span>Mobile apps</span><span>Made in England</span><span>Persistent by name</span>
+      <span>Independent</span><span>Mobile apps</span><span>Made in England</span><span>Persistent by name</span>
+    </div>
+  </div>
+
+  <footer class="legal">
     <p>Badgering Studios Ltd is a company registered in England and Wales, company number 17594504.</p>
     <p>Registered office: 82a James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, United Kingdom.</p>
-    <p><a href="privacy.html">Privacy</a> · © 2026 Badgering Studios Ltd</p>
+    <p><a href="privacy.html">Privacy</a> · <a href="mailto:hello@badgeringstudios.com">hello@badgeringstudios.com</a> · © 2026 Badgering Studios Ltd</p>
   </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="badger" viewBox="0 0 100 100">
+      <circle cx="25" cy="19" r="10" fill="currentColor"/>
+      <circle cx="75" cy="19" r="10" fill="currentColor"/>
+      <path fill="currentColor" d="M50 94C38 94 16 72 12 46 10 30 17 15 32 12h36c15 3 22 18 20 34-4 26-26 48-38 48Z"/>
+      <path fill="none" stroke="var(--stripe)" stroke-width="11" stroke-linecap="round" d="M28 18Q31 44 41 70M72 18Q69 44 59 70"/>
+      <circle cx="35" cy="46" r="2.6" fill="currentColor"/>
+      <circle cx="65" cy="46" r="2.6" fill="currentColor"/>
+      <ellipse cx="50" cy="87" rx="6" ry="4.5" fill="var(--stripe)"/>
+    </symbol>
+  </svg>
 </body>
 </html>

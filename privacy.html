@@ -5,12 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy · Badgering Studios Ltd</title>
   <meta name="description" content="Privacy notice for the badgeringstudios.com website.">
+  <meta name="theme-color" content="#0d0d0d">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
-    <p><a href="./">← Badgering Studios</a></p>
+  <header class="bar">
+    <a class="brand" href="./" aria-label="Badgering Studios home">
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><use href="#badger"/></svg>
+      <span>Badgering Studios</span>
+    </a>
+    <a class="meta" href="./">← Back</a>
+  </header>
+
+  <main class="prose">
     <h1>Privacy</h1>
     <p>This notice covers the badgeringstudios.com website only.</p>
     <p>This website does not use cookies, analytics or tracking, and it does not collect any personal information.</p>
@@ -19,9 +27,22 @@
     <p>Questions: <a href="mailto:hello@badgeringstudios.com">hello@badgeringstudios.com</a></p>
     <p class="muted">Last updated 1 December 2026.</p>
   </main>
-  <footer>
+
+  <footer class="legal">
     <p>Badgering Studios Ltd is a company registered in England and Wales, company number 17594504.</p>
     <p>Registered office: 82a James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, United Kingdom.</p>
   </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="badger" viewBox="0 0 100 100">
+      <circle cx="25" cy="19" r="10" fill="currentColor"/>
+      <circle cx="75" cy="19" r="10" fill="currentColor"/>
+      <path fill="currentColor" d="M50 94C38 94 16 72 12 46 10 30 17 15 32 12h36c15 3 22 18 20 34-4 26-26 48-38 48Z"/>
+      <path fill="none" stroke="var(--stripe)" stroke-width="11" stroke-linecap="round" d="M28 18Q31 44 41 70M72 18Q69 44 59 70"/>
+      <circle cx="35" cy="46" r="2.6" fill="currentColor"/>
+      <circle cx="65" cy="46" r="2.6" fill="currentColor"/>
+      <ellipse cx="50" cy="87" rx="6" ry="4.5" fill="var(--stripe)"/>
+    </symbol>
+  </svg>
 </body>
 </html>
