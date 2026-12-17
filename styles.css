@@ -161,3 +161,76 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* our apps: one .app block per app, stacked; see README.md */
+.apps {
+  max-width: 82rem;
+  margin: clamp(3rem, 8vw, 6rem) auto 0;
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+  border-top: 1px solid var(--rule);
+}
+.apps h2 {
+  margin: 0 0 clamp(2rem, 5vw, 3.5rem);
+  font-size: clamp(2.5rem, 7vw, 5.5rem);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+.app-list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(3rem, 7vw, 5rem); }
+.app {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(1.75rem, 5vw, 4.5rem);
+  align-items: center;
+}
+.app-cover {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+  border-radius: 28px;
+  background: var(--app-colour);
+  color: var(--app-ink);
+}
+.app-icon { position: absolute; left: 1.25rem; top: 1.25rem; width: clamp(2.5rem, 5vw, 3.5rem); height: auto; }
+.app-art {
+  position: absolute;
+  right: 12%;
+  bottom: 0;
+  height: 122%;
+  width: auto;
+}
+.app-text h3 {
+  margin: 0;
+  font-size: clamp(2.75rem, 7vw, 5.5rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+}
+.app-what { max-width: 32rem; margin: 1rem 0 0; font-size: clamp(1.0625rem, 1.6vw, 1.25rem); }
+.app-status { margin: 0.75rem 0 1.75rem; color: var(--muted); }
+.app-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1.5rem;
+  border: 1px solid var(--fg);
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .25s, color .25s;
+}
+.app-link .arrow { font-size: 1.25rem; line-height: 1; }
+/* the whole block opens the app's page */
+.app-link::after { content: ""; position: absolute; inset: 0; border-radius: 28px; }
+.app:hover .app-link { background: var(--fg); color: var(--bg); }
+.app:hover .app-link .arrow { transform: translateX(6px); }
+
+/* privacy page pointer */
+.aside { margin-top: 2.5rem; padding: 1.25rem 1.5rem; border: 1px solid var(--rule); border-radius: 16px; }
+.aside p { margin: 0; }
+
+@media (max-width: 760px) {
+  .app { grid-template-columns: 1fr; }
+  .app-cover { max-width: 30rem; }
+}

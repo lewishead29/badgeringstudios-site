@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akimbo: a pose camera for iPhone</title>
+  <meta name="description" content="Akimbo is a camera for posing. Pick a pose, line up with the see-through figure on your camera and take the photo. Coming soon to the App Store for iPhone.">
+  <link rel="canonical" href="https://badgeringstudios.com/akimbo/">
+  <meta name="theme-color" content="#FFE074">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Badgering Studios">
+  <meta property="og:title" content="Akimbo: a pose camera for iPhone">
+  <meta property="og:description" content="Pick a pose, line up with the see-through figure on your camera and take the photo. Coming soon to the App Store for iPhone.">
+  <meta property="og:url" content="https://badgeringstudios.com/akimbo/">
+  <meta property="og:image" content="https://badgeringstudios.com/akimbo/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Akimbo wordmark beside a woman standing with her hands on her hips">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/bricolage-800.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fonts/dmsans.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="akimbo.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="mark" viewBox="0 0 100 100">
+      <circle cx="50" cy="14" r="11" fill="currentColor"/>
+      <path d="M50 34L22 51L50 68L78 51ZM50 68L35 93M50 68L65 93" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+
+  <header class="hero">
+    <div class="wrap top">
+      <a class="wordmark" href="./"><svg aria-hidden="true" focusable="false"><use href="#mark"/></svg>akimbo</a>
+      <nav aria-label="Akimbo">
+        <ul>
+          <li class="hide-sm"><a href="#how">How it works</a></li>
+          <li><a href="#help">Help</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <svg class="ribbon" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="ribbon-colours" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="0">
+          <stop offset="0" stop-color="#FF8FAB"/>
+          <stop offset="0.35" stop-color="#C9B8FF"/>
+          <stop offset="0.62" stop-color="#A8E6C3"/>
+          <stop offset="0.85" stop-color="#A5D2FF"/>
+          <stop offset="1" stop-color="#FFA9BE"/>
+        </linearGradient>
+        <path id="ribbon-path" d="M-40 262C110 300 230 190 380 200S610 290 735 205 900 40 1050 58"/>
+      </defs>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#ribbon-path" stroke="#17131F" stroke-width="44" vector-effect="non-scaling-stroke" transform="translate(0 5)"/>
+        <use href="#ribbon-path" stroke="#17131F" stroke-width="44" vector-effect="non-scaling-stroke"/>
+        <use href="#ribbon-path" stroke="url(#ribbon-colours)" stroke-width="37" vector-effect="non-scaling-stroke"/>
+      </g>
+    </svg>
+
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1>Always know how to pose</h1>
+        <p class="lede">Akimbo is a camera for posing. Pick a pose and a see-through figure appears over your camera. Line up with it, then take the photo.</p>
+        <p class="status">
+          <span class="pill">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="3.2" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="10" y="4.6" width="4" height="1.6" rx=".8" fill="currentColor"/></svg>
+            Coming soon to the App Store, for iPhone
+          </span>
+        </p>
+        <!--
+          APP STORE LINK GOES HERE.
+          When Akimbo is live, replace the whole <p class="status"> above with Apple's
+          "Download on the App Store" badge (official artwork only, from
+          https://developer.apple.com/app-store/marketing/guidelines/), linking to the app's
+          App Store address, for example:
+            <a class="store" href="https://apps.apple.com/app/idXXXXXXXXXX"><img src="img/app-store-badge.svg" alt="Download on the App Store" width="160" height="53"></a>
+          Then change "Coming soon" in the Our apps section of /index.html too.
+        -->
+      </div>
+      <div class="hero-art">
+        <img src="img/pose-hands-on-hips-538.webp" srcset="img/pose-hands-on-hips-300.webp 300w, img/pose-hands-on-hips-538.webp 538w" sizes="(max-width: 860px) 60vw, 22vw" width="538" height="1196" alt="A woman standing with her hands on her hips" fetchpriority="high">
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="band" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="intro">
+          <h2 id="how-title">How it works</h2>
+          <p>No more standing there wondering what to do with your hands.</p>
+        </div>
+        <ol class="steps">
+          <li style="--c: var(--pink)">
+            <div class="step-art step-pose">
+              <img src="img/mannequin-board-520.webp" srcset="img/mannequin-board-260.webp 260w, img/mannequin-board-520.webp 520w" sizes="(max-width: 860px) 45vw, 12vw" width="520" height="1312" alt="A mannequin figure walking with a surfboard under one arm" loading="lazy">
+            </div>
+            <div class="step-head"><span class="num" aria-hidden="true">1</span><h3>Pick a pose</h3></div>
+            <p>Browse hundreds of poses. Each one is a mannequin figure with three short steps: where your weight, hands and chin go.</p>
+          </li>
+          <li style="--c: var(--blue)">
+            <div class="step-art step-camera">
+              <img src="img/camera-phone-680.webp" srcset="img/camera-phone-340.webp 340w, img/camera-phone-680.webp 680w" sizes="(max-width: 860px) 60vw, 16vw" width="680" height="1319" alt="Akimbo's camera on an iPhone, with a see-through figure over a woman walking" loading="lazy">
+            </div>
+            <div class="step-head"><span class="num" aria-hidden="true">2</span><h3>Line up with the figure</h3></div>
+            <p>The pose sits over your live camera as a see-through figure. Move it, pinch it to size, or hide it.</p>
+          </li>
+          <li style="--c: var(--mint)">
+            <div class="step-art step-photo">
+              <img class="photo" src="img/photo-after-520.webp" srcset="img/photo-after-260.webp 260w, img/photo-after-520.webp 520w" sizes="(max-width: 860px) 50vw, 15vw" width="520" height="981" alt="The finished photo: a woman in a leather jacket with her thumbs in her front pockets" loading="lazy">
+            </div>
+            <div class="step-head"><span class="num" aria-hidden="true">3</span><h3>Take the photo</h3></div>
+            <p>Tap the shutter or set the timer. Save the shots you like to Photos.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band compare" aria-labelledby="compare-title">
+      <div class="wrap compare-grid">
+        <div>
+          <h2 id="compare-title">Same outfit. Better pose.</h2>
+          <p>Same place, same clothes, same light. The only thing that changed is the pose.</p>
+        </div>
+        <div class="before-after">
+          <figure class="shot-before">
+            <img class="photo" src="img/photo-before-520.webp" srcset="img/photo-before-260.webp 260w, img/photo-before-520.webp 520w" sizes="(max-width: 860px) 38vw, 20vw" width="520" height="980" alt="Before: a woman standing with her arms by her sides" loading="lazy">
+            <figcaption class="tag">Just standing there</figcaption>
+          </figure>
+          <div class="move" aria-hidden="true">
+            <img src="img/mannequin-pockets-240.webp" srcset="img/mannequin-pockets-120.webp 120w, img/mannequin-pockets-240.webp 240w" sizes="(max-width: 860px) 12vw, 6vw" width="240" height="750" alt="" loading="lazy">
+            <svg viewBox="0 0 100 60" fill="none" stroke="#17131F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18C30 -2 66 0 86 34"/><path d="M70 30L87 37 91 19"/></svg>
+          </div>
+          <figure class="shot-after">
+            <img class="photo" src="img/photo-after-520.webp" srcset="img/photo-after-260.webp 260w, img/photo-after-520.webp 520w" sizes="(max-width: 860px) 38vw, 20vw" width="520" height="981" alt="After: the same woman with her weight on one leg and her thumbs in her front pockets" loading="lazy">
+            <figcaption class="tag">Thumbs in front pockets</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band who" aria-labelledby="who-title">
+      <div class="wrap who-grid">
+        <div class="who-text">
+          <h2 id="who-title">For anyone who freezes when the camera comes out</h2>
+          <p>Holidays, nights out, outfit posts and dating profile photos. Poses for one, for two and for the whole group, in twelve packs.</p>
+          <ul class="packs" aria-label="The twelve packs">
+            <li style="--c:#FFE074">Beach and pool</li>
+            <li style="--c:#FFA9BE">Couples</li>
+            <li style="--c:#A5D2FF">City break</li>
+            <li style="--c:#A8E6C3">Besties</li>
+            <li style="--c:#C9B8FF">Night out</li>
+            <li style="--c:#FFC29B">Cafe and dinner</li>
+            <li style="--c:#17131F; --t:#A5D2FF">The profile six</li>
+            <li style="--c:#FF9A85">Dating profile</li>
+            <li style="--c:#ECE8F2">Mirror selfies</li>
+            <li style="--c:#EDB5F2">Outfit check</li>
+            <li style="--c:#BFEDEA">Winter and ski</li>
+            <li style="--c:#D9F08A">Gym</li>
+          </ul>
+        </div>
+        <div class="crowd">
+          <img class="c1" src="img/man-crouch-560.webp" srcset="img/man-crouch-280.webp 280w, img/man-crouch-560.webp 560w" sizes="(max-width: 860px) 40vw, 18vw" width="560" height="821" alt="A man crouching and smiling" loading="lazy">
+          <img class="c2" src="img/couple-piggyback-480.webp" srcset="img/couple-piggyback-240.webp 240w, img/couple-piggyback-480.webp 480w" sizes="(max-width: 860px) 36vw, 16vw" width="480" height="1195" alt="A couple laughing, one carrying the other on his back" loading="lazy">
+          <img class="c3" src="img/besties-dance-760.webp" srcset="img/besties-dance-380.webp 380w, img/besties-dance-760.webp 760w" sizes="(max-width: 860px) 50vw, 24vw" width="760" height="972" alt="Two friends dancing, one twirling the other" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="more-title">
+      <div class="wrap more-grid">
+        <div class="card-art">
+          <img class="phone" src="img/card-phone-600.webp" srcset="img/card-phone-300.webp 300w, img/card-phone-600.webp 600w" sizes="(max-width: 860px) 45vw, 20vw" width="600" height="1274" alt="The photographer card on an iPhone, showing eye level, 3 big steps back and the 1x lens" loading="lazy">
+          <img class="snapper" src="img/photographer-356.webp" srcset="img/photographer-180.webp 180w, img/photographer-356.webp 356w" sizes="(max-width: 860px) 22vw, 10vw" width="356" height="1234" alt="" loading="lazy">
+        </div>
+        <div>
+          <h2 id="more-title">Made for the whole shoot</h2>
+          <ul class="features">
+            <li>
+              <h3>A cheat sheet for your photographer</h3>
+              <p>The photographer card shows whoever is holding your phone how high to hold it, how far back to stand, which lens to use and which way up. Show it to them, or send it before you go.</p>
+            </li>
+            <li>
+              <h3>A shot list made for you</h3>
+              <p>Tell Akimbo what you're shooting, who's holding the phone and what you find hardest. The poses that help most come first.</p>
+            </li>
+            <li>
+              <h3>Boards for later</h3>
+              <p>Save poses to a board for a trip or a night out, then shoot them in order when you get there.</p>
+            </li>
+            <li>
+              <h3>A proper camera</h3>
+              <p>Timer, flash, front and back cameras, and 0.5x, 1x and 2x where your iPhone has those lenses.</p>
+            </li>
+            <li>
+              <h3>Private by design</h3>
+              <p>The camera and your photos stay on your phone. There's no account to make, and every pose is already on your phone, so it works without a connection.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band plan" aria-labelledby="plan-title">
+      <div class="wrap">
+        <div class="plan-box">
+          <h2 id="plan-title">Akimbo needs a subscription</h2>
+          <div>
+          <p>After a few quick questions, you choose a plan in the app. The App Store shows the price in your currency before you buy, and you can cancel at any time in your iPhone's Settings.</p>
+          <div class="actions">
+            <a class="pill" href="terms/">Terms of use</a>
+            <a class="pill" href="privacy/">Privacy policy</a>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band help" id="help" aria-labelledby="help-title">
+      <div class="wrap help-grid">
+        <div>
+          <h2 id="help-title">Help</h2>
+          <p>Something not working, or a question we haven't answered here? Email us and tell us which iPhone you have.</p>
+          <a class="mail" href="mailto:support@badgeringstudios.com?subject=Akimbo">support@badgeringstudios.com</a>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>How do I cancel or change my plan?</summary>
+            <div class="answer">
+              <p>In Akimbo, tap the gear on your shot list to open Settings, then tap Manage subscription. You can also open your iPhone's Settings, tap your name, then Subscriptions.</p>
+              <p>If you cancel, you keep Akimbo until the end of the period you've paid for.</p>
+            </div>
+          </details>
+          <details>
+            <summary>I've already paid. How do I get my plan back?</summary>
+            <div class="answer">
+              <p>On a new iPhone, or after deleting the app, tap Restore purchase. It's in Akimbo's Settings, and on the plan screen. Use the same Apple account you paid with.</p>
+            </div>
+          </details>
+          <details>
+            <summary>It says camera access is off</summary>
+            <div class="answer">
+              <p>Akimbo needs the camera to show the figure over you. Tap Open Settings on that screen, or find Akimbo in your iPhone's Settings, then turn on Camera.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Where are my photos?</summary>
+            <div class="answer">
+              <p>Akimbo adds a photo to your library when you tap Save. To keep every shot, turn on Save every shot to Photos in Akimbo's Settings.</p>
+              <p>If photos don't save, find Akimbo in your iPhone's Settings and allow it to add photos.</p>
+            </div>
+          </details>
+          <details>
+            <summary>How do I get a refund?</summary>
+            <div class="answer">
+              <p>Apple handles payments and refunds. Ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Do I need an account or a connection?</summary>
+            <div class="answer">
+              <p>There's no account. The poses are on your phone, so you can shoot without signal. You need a connection to buy or restore a plan.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Does Akimbo upload my photos?</summary>
+            <div class="answer">
+              <p>No. Camera frames and photos stay on your phone. The <a href="privacy/">privacy policy</a> explains the anonymous usage counts we collect.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Is Akimbo on Android or iPad?</summary>
+            <div class="answer">
+              <p>No. Akimbo is made for iPhone.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="wordmark" href="./"><svg aria-hidden="true" focusable="false"><use href="#mark"/></svg>akimbo</a>
+        <nav aria-label="Akimbo links">
+          <ul>
+            <li><a href="terms/">Terms of use</a></li>
+            <li><a href="privacy/">Privacy policy</a></li>
+            <li><a href="#help">Help</a></li>
+            <li><a href="../">Badgering Studios</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="note">The Akimbo privacy policy covers the app. The <a href="../privacy.html">website privacy notice</a> covers badgeringstudios.com itself.</p>
+      <div class="legal">
+        <p>Akimbo is made by Badgering Studios Ltd, a company registered in England and Wales, company number 17594504.</p>
+        <p>Registered office: 82a James Carter Road, Mildenhall, Bury St. Edmunds, IP28 7DE, United Kingdom.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
