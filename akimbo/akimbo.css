@@ -367,6 +367,8 @@ a.pill:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
 .doc > * { max-width: 42rem; }
 .doc h2 { font-size: clamp(1.5rem, 3vw, 1.875rem); line-height: 1.1; letter-spacing: -0.03em; margin: 2.75rem 0 0.75rem; }
 .doc p { margin: 0 0 0.9rem; }
+.doc ul { margin: 0 0 0.9rem; padding-left: 1.3rem; list-style: disc; }
+.doc li { margin: 0 0 0.45rem; }
 .doc .muted { color: var(--muted); font-size: 1rem; }
 .doc .card { background: var(--neutral); border-radius: 22px; padding: 1.25rem 1.4rem 0.4rem; margin: 1.25rem 0; }
 
