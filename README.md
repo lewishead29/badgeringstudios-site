@@ -16,7 +16,7 @@ Legal details must match Companies House (company 17594504) exactly.
 
 Akimbo's pages share `akimbo/akimbo.css`, the fonts in `akimbo/fonts/` (subsets of Bricolage Grotesque and DM Sans, both SIL Open Font License, licences alongside) and the pictures in `akimbo/img/`.
 
-When Akimbo is on the App Store, add the link where the comment `APP STORE LINK GOES HERE` says in `akimbo/index.html`, and change "Coming soon" in the Our apps section of `index.html`.
+Akimbo is on the App Store (id 6847879387). The badge on its page, `akimbo/img/app-store-badge.svg`, is Apple's own artwork: do not recolour or redraw it.
 
 ## Adding an app to Our apps
 

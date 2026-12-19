@@ -153,6 +153,8 @@ a.pill:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
 }
 .lede { max-width: 29rem; margin-top: 1.5rem; font-size: clamp(1.125rem, 1.7vw, 1.3125rem); font-weight: 500; }
 .status { margin-top: 2rem; }
+.store { display: inline-block; border-radius: 10px; }
+.store img { display: block; width: 180px; height: auto; }
 .status .pill { cursor: default; text-wrap: balance; }
 .status svg { width: 1.1rem; height: 1.1rem; flex: none; }
 .hero-art { align-self: end; justify-self: center; position: relative; }
