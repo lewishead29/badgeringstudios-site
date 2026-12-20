@@ -10,7 +10,7 @@
 
 * { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 
 body {
   margin: 0;
@@ -65,6 +65,10 @@ a:focus-visible { outline: 2px solid var(--fg); outline-offset: 4px; border-radi
   text-transform: uppercase;
   text-decoration: none;
 }
+
+.sections { display: flex; gap: clamp(1rem, 3vw, 2rem); }
+.sections a { font-weight: 650; text-decoration: none; padding: 0.35rem 0; }
+.sections a:hover { text-decoration: underline; }
 
 /* hero */
 main { flex: 1; padding: 0 var(--pad); }
@@ -159,6 +163,7 @@ h1 {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
@@ -192,6 +197,8 @@ h1 {
   background: var(--app-colour);
   color: var(--app-ink);
 }
+.game-cover { aspect-ratio: 16 / 9; margin-top: 0; overflow: hidden; background: #150a3d; }
+.game-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .app-icon { position: absolute; left: 1.25rem; top: 1.25rem; width: clamp(2.5rem, 5vw, 3.5rem); height: auto; }
 .app-art {
   position: absolute;
